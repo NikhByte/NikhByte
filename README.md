@@ -18,7 +18,7 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NikhByte/BeamShare">BeamShare</a></h3>
       <code>Go</code>
-      <p>A file-sharing tool that sends files directly between devices on the same network, with no cloud service.</p>
+      <p>Sends files from your terminal to a browser on another device, directly when possible and through an encrypted relay when not.</p>
     </td>
   </tr>
 </table>
