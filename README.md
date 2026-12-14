@@ -1,41 +1,42 @@
-# Nikhil
+<p align="center">
+  <img src="assets/header.svg" alt="Nikhil, software developer and CS student at IIT Jodhpur" width="100%">
+</p>
 
-B.Tech Computer Science and Engineering '29 (2nd Year) at **IIT Jodhpur**.  
-Focused on systems telemetry, adaptive schedulers, and local-first networking tools in Python, Go, and TypeScript.
+I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhpur** (class of 2029). I enjoy building software end to end, from backend services and tools to the interfaces people use. I mostly work in Python, Go and TypeScript, and I'm always picking up something new.
 
-[GitHub](https://github.com/NikhByte) &nbsp;·&nbsp; [Email](mailto:nikhil010407@gmail.com) &nbsp;·&nbsp; [Portfolio](https://github.com/NikhByte/Portfolio)
+**Contact:** [nikhil010407@gmail.com](mailto:nikhil010407@gmail.com) &nbsp;·&nbsp; **Portfolio:** [NikhByte/Portfolio](https://github.com/NikhByte/Portfolio)
 
----
-
-### Selected Work
+## Selected work
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/NikhByte/CogniOS-test"><b>CogniOS</b></a> · <code>Python</code> <code>PyTorch</code> <code>SQLite WAL</code>
-      <br><br>
-CogniOS is an AI-assisted Linux OS observability and adaptive workload optimization platform. Operating strictly in user space, it collects real-time telemetry, detects slowdown anomalies, and uses semi-supervised machine learning (KMeans and XGBoost) to classify workloads, dynamically tuning process priorities, CPU affinity, and I/O scheduling while providing natural language LLM explanations.
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/NikhByte/CogniOS-test">CogniOS</a></h3>
+      <code>Python</code> <code>PyTorch</code> <code>XGBoost</code> <code>SQLite</code>
+      <p>A Linux tool that monitors system performance and automatically tunes how programs run.</p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NikhByte/BeamShare"><b>BeamShare</b></a> · <code>Go</code>
-      <br><br>
-      Local peer-to-peer transport daemon. Implements fast local subnet discovery, segmented streaming, and zero-cloud dependency for resilient high-speed file transfers.
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/NikhByte/BeamShare">BeamShare</a></h3>
+      <code>Go</code>
+      <p>A file-sharing tool that sends files directly between devices on the same network, with no cloud service.</p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NikhByte/spark"><b>spark</b></a> · <code>TypeScript</code>
-      <br><br>
-      Self-hosted Personal Access Remote Kit. Lightweight remote workspace orchestrator, secure tunneling harness, and headless environment manager.
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/NikhByte/spark">spark</a></h3>
+      <code>TypeScript</code>
+      <p>A self-hosted tool for managing and securely accessing remote workspaces.</p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>Other builds & experiments</b></summary>
+<summary><b>Other projects</b></summary>
 <br>
 
-- [lazyterminal](https://github.com/NikhByte/lazyterminal) — Fast terminal configuration and developer productivity scripts.
-- [Portfolio](https://github.com/NikhByte/Portfolio) — Minimalist web showcase.
+- [lazyterminal](https://github.com/NikhByte/lazyterminal): terminal setup and productivity scripts
+- [Portfolio](https://github.com/NikhByte/Portfolio): personal portfolio site
 
 </details>
+
+## Languages and tools
+
+<img src="assets/stack.svg" alt="Python, Go, TypeScript, PyTorch, Linux, SQLite, Bash, Git" width="100%">
