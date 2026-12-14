@@ -10,20 +10,15 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/NikhByte/CogniOS-test">CogniOS</a></h3>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NikhByte/CogniOS-revamped">CogniOS</a></h3>
       <code>Python</code> <code>PyTorch</code> <code>XGBoost</code> <code>SQLite</code>
       <p>A Linux tool that monitors system performance and automatically tunes how programs run.</p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/NikhByte/BeamShare">BeamShare</a></h3>
       <code>Go</code>
       <p>A file-sharing tool that sends files directly between devices on the same network, with no cloud service.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/NikhByte/spark">spark</a></h3>
-      <code>TypeScript</code>
-      <p>A self-hosted tool for managing and securely accessing remote workspaces.</p>
     </td>
   </tr>
 </table>
