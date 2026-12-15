@@ -4,7 +4,7 @@
 
 I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhpur** (class of 2029). I enjoy building software end to end, from backend services and tools to the interfaces people use. I mostly work in Python, Go and TypeScript, and I'm always picking up something new.
 
-**Contact:** [nikhil010407@gmail.com](mailto:nikhil010407@gmail.com) &nbsp;·&nbsp; **Portfolio:** [NikhByte/Portfolio](https://github.com/NikhByte/Portfolio)
+**Contact:** [nikhil010407@gmail.com](mailto:nikhil010407@gmail.com) &nbsp;·&nbsp; **Portfolio:** [nikhbyte.vercel.app](https://nikhbyte.vercel.app) &nbsp;·&nbsp; **X:** [@NikhByte](https://x.com/NikhByte)
 
 ## Selected work
 
@@ -12,7 +12,7 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NikhByte/CogniOS-revamped">CogniOS</a></h3>
-      <code>Python</code> <code>PyTorch</code> <code>XGBoost</code> <code>SQLite</code>
+      <code>Python</code> <code>Rust</code> <code>XGBoost</code> <code>SQLite</code>
       <p>A Linux tool that monitors system performance and automatically tunes how programs run.</p>
     </td>
     <td width="50%" valign="top">
@@ -27,11 +27,11 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
 <summary><b>Other projects</b></summary>
 <br>
 
-- [lazyterminal](https://github.com/NikhByte/lazyterminal): terminal setup and productivity scripts
-- [Portfolio](https://github.com/NikhByte/Portfolio): personal portfolio site
+- [lazyterminal](https://github.com/NikhByte/lazyterminal): a terminal assistant that fixes command typos, suggests commands as you type, and explains why a command failed. Works offline
+- [Portfolio](https://nikhbyte.vercel.app): my personal site ([source](https://github.com/NikhByte/Portfolio))
 
 </details>
 
 ## Languages and tools
 
-<img src="assets/stack.svg" alt="Python, Go, TypeScript, PyTorch, Linux, SQLite, Bash, Git" width="100%">
+<img src="assets/stack.svg" alt="Python, Go, TypeScript, Linux, SQLite, Bash, Git" width="100%">
