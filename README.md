@@ -13,7 +13,7 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NikhByte/CogniOS-revamped">CogniOS</a></h3>
       <code>Python</code> <code>Rust</code> <code>XGBoost</code> <code>SQLite</code>
-      <p>A Linux tool that monitors system performance and automatically tunes how programs run.</p>
+      <p>A Linux tool that monitors system performance and automatically tunes how programs run. A DevlUp Labs team project; I built FocusOS, the part that detects what you are doing and adjusts program priorities.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NikhByte/BeamShare">BeamShare</a></h3>
