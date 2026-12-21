@@ -23,6 +23,21 @@ I'm a second-year B.Tech Computer Science and Engineering student at **IIT Jodhp
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NikhByte/Findling">Findling</a></h3>
+      <code>Rust</code> <code>Tauri</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code>
+      <p>A Linux desktop app with one search box for your documents, PDFs and screenshots. It reads the text inside images and runs entirely on your computer.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NikhByte/DiffKitsune">DiffKitsune</a></h3>
+      <code>Python</code> <code>MCP</code>
+      <p>A local snapshot debugger. It tells you the first step, field and source file where your data changed, and AI coding agents can read the same evidence.</p>
+    </td>
+  </tr>
+</table>
+
 <details>
 <summary><b>Other projects</b></summary>
 <br>
